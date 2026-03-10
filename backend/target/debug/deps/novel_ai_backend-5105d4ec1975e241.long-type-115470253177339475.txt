@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = axum::Json<plot_hole::Model>> {get_plot_hole}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = axum::Json<plot_hole::Model>> {get_plot_hole}: Handler<_, _>

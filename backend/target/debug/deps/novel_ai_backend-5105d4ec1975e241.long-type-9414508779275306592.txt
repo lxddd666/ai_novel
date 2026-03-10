@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<UpdateAiConfigRequest>) -> impl Future<Output = Result<axum::Json<ApiResponse<ai_config::Model>>, AppError>> {update_ai_config}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<UpdateAiConfigRequest>) -> impl Future<Output = Result<axum::Json<ApiResponse<ai_config::Model>>, AppError>> {update_ai_config}: Handler<_, _>

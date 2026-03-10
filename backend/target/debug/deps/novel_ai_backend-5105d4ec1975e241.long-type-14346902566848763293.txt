@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<UpdateCharacterRequest>) -> impl Future<Output = axum::Json<character::Model>> {update_character}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<UpdateCharacterRequest>) -> impl Future<Output = axum::Json<character::Model>> {update_character}: Handler<_, _>

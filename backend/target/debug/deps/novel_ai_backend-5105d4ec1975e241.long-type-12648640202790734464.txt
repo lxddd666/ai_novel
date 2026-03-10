@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = Result<axum::Json<ApiResponse<Vec<plot_hole::Model>>>, AppError>> {list_plot_holes}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = Result<axum::Json<ApiResponse<Vec<plot_hole::Model>>>, AppError>> {list_plot_holes}: Handler<_, _>

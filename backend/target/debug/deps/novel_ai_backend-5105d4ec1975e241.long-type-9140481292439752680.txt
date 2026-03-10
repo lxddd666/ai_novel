@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = Result<axum::Json<ApiResponse<novel::Model>>, AppError>> {get_novel}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = Result<axum::Json<ApiResponse<novel::Model>>, AppError>> {get_novel}: Handler<_, _>

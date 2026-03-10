@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = axum::Json<novel::Model>> {get_novel}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = axum::Json<novel::Model>> {get_novel}: Handler<_, _>

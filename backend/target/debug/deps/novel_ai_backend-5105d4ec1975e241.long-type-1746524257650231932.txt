@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = Result<axum::Json<ApiResponse<Vec<outline::Model>>>, AppError>> {list_outlines}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>) -> impl Future<Output = Result<axum::Json<ApiResponse<Vec<outline::Model>>>, AppError>> {list_outlines}: Handler<_, _>

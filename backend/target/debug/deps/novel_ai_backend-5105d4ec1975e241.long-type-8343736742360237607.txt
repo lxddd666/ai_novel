@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<UpdateOutlineRequest>) -> impl Future<Output = axum::Json<outline::Model>> {update_outline}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<UpdateOutlineRequest>) -> impl Future<Output = axum::Json<outline::Model>> {update_outline}: Handler<_, _>

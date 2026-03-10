@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>) -> impl Future<Output = axum::Json<Vec<ai_config::Model>>> {list_ai_configs}
+fn(axum::extract::State<AppState>) -> impl Future<Output = axum::Json<Vec<ai_config::Model>>> {list_ai_configs}: Handler<_, _>

@@ -1,0 +1,89 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.title {
+  font-family: var(--font-title);
+  font-size: var(--text-2xl);
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.mapName {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  background: rgba(96, 165, 250, 0.1);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  color: var(--status-blue);
+}
+
+.section {
+  padding: var(--space-lg);
+  background: var(--glass-bg);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-md);
+}
+
+.section h3 {
+  font-family: var(--font-title);
+  font-size: var(--text-lg);
+  color: var(--accent);
+  margin-bottom: var(--space-sm);
+}
+
+.section p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.empty {
+  color: var(--text-muted) !important;
+}
+
+.plotHoles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.plotHole {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-sm);
+  background: var(--primary);
+  border-radius: var(--radius-sm);
+}
+
+.status {
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+}
+
+.filled {
+  background: rgba(74, 222, 128, 0.1);
+  color: var(--status-green);
+}
+
+.unfilled {
+  background: rgba(248, 113, 113, 0.1);
+  color: var(--status-red);
+}
+
+.plotHoleTitle {
+  color: var(--text-primary);
+}

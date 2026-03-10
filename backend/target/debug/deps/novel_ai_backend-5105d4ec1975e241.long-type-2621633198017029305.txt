@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<CreateItemRequest>) -> impl Future<Output = axum::Json<item::Model>> {create_item}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<CreateItemRequest>) -> impl Future<Output = axum::Json<item::Model>> {create_item}: Handler<_, AppState>

@@ -1,0 +1,2 @@
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<CreateChapterRequest>) -> impl Future<Output = Result<axum::Json<ApiResponse<chapter::Model>>, AppError>> {create_chapter}
+fn(axum::extract::State<AppState>, axum::extract::Path<i64>, axum::Json<CreateChapterRequest>) -> impl Future<Output = Result<axum::Json<ApiResponse<chapter::Model>>, AppError>> {create_chapter}: Handler<_, _>

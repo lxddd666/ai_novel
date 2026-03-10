@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof:*)",
+      "Bash(sed:*)",
+      "Bash(cargo build:*)",
+      "Bash(cargo doc:*)",
+      "Bash(rustc:*)",
+      "Bash(cat:*)",
+      "Bash(cargo:*)",
+      "Bash(mysql:*)",
+      "Bash(brew services:*)",
+      "Bash(/usr/local/bin/mysql:*)",
+      "Bash(mysqladmin --socket=/var/run/mysqld/mysqld.sock version)",
+      "Bash(mysqladmin --socket=/usr/local/var/mysql/version)",
+      "Read(//usr/local/**)",
+      "Bash(curl:*)",
+      "Bash(npm install:*)",
+      "Bash(npm:*)",
+      "Bash(pnpm install:*)"
+    ]
+  }
+}
